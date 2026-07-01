@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>재미있는 그림들</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: skyblue;
+      border: 10px solid red;
+      height: 100vh;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      margin-top: 20px;
+      color: navy;
+      font-size: 40px;
+      text-shadow: 2px 2px 4px white;
+    }
+
+    .image-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-grow: 1;
+    }
+
+    .image-container img {
+      width: 200px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+    }
+
+    .bottom-name {
+      font-size: 50px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 상단 제목 -->
+  <h1>재미있는 그림들</h1>
+
+  <!-- 가운데 이미지 3개 -->
+  <div class="image-container">
+    <img src="https://raw.githubusercontent.com/kyoungjaim/AX2/main/1.png" alt="image1">
+    <img src="https://raw.githubusercontent.com/kyoungjaim/AX2/main/2.png" alt="image2">
+    <img src="https://raw.githubusercontent.com/kyoungjaim/AX2/main/3.png" alt="image3">
+  </div>
+
+  <!-- 하단 이름 -->
+  <div class="bottom-name">임 경 자</div>
+
+</body>
+</html>
